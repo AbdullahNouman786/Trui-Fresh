@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(pnpm -v)",
+      "Bash(pnpm add *)",
+      "Bash(where mongod *)",
+      "Bash(where mongosh *)",
+      "Bash(tasklist)",
+      "Bash(timeout 8 node index.js)",
+      "Bash(ls -la /tmp/server_boot.log 2>&1; echo \"---\"; cat \"/c/Users/Abii/Desktop/Trui Fresh/server/.env\" 2>&1 | head -5)",
+      "Read(//tmp/**)",
+      "Bash(node index.js)",
+      "Bash(pnpm run *)",
+      "Bash(echo \"EXIT CODE: $?\")",
+      "Bash(node --check index.js)"
+    ]
+  }
+}

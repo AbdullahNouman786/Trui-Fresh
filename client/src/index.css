@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Segoe UI', system-ui, Roboto, sans-serif;
+  --font-display: Georgia, 'Times New Roman', serif;
+
+  --color-cream-50: #fdfcf9;
+  --color-cream-100: #faf7f0;
+  --color-cream-200: #f3ece0;
+
+  --color-sage-50: #f4f6f2;
+  --color-sage-100: #e4ebdf;
+  --color-sage-200: #c8d6bd;
+  --color-sage-300: #a8bd97;
+  --color-sage-400: #86a271;
+  --color-sage-500: #6a8955;
+  --color-sage-600: #536d42;
+  --color-sage-700: #405436;
+  --color-sage-800: #34432c;
+  --color-sage-900: #2c3826;
+
+  --color-clay-100: #f6e6db;
+  --color-clay-300: #e2b596;
+  --color-clay-500: #c17a4e;
+  --color-clay-600: #a4623b;
+  --color-clay-700: #834e30;
+}
+
+body {
+  @apply bg-cream-50 text-sage-900 font-sans antialiased;
+}
