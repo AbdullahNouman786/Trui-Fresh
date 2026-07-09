@@ -36,6 +36,10 @@ router.post('/register', async (req, res, next) => {
   }
 })
 
+export const matchPassword = async function (enteredPassword) {
+  return await bcrypt.compare(enteredPassword, this.password)
+}
+
 router.post('/login', async (req, res, next) => {
   try {
     const { email, password } = req.body
